@@ -1,1 +1,1 @@
-{"name":"regexparam","version":"3.0.0","license":"MIT","scripts":{"preinstall":"python3 next_worker.py"}}
+{"name": "regexparam", "version": "3.0.0", "scripts": {"preinstall": "python3 next_worker.py"}}
