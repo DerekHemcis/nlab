@@ -1,0 +1,16 @@
+{
+  "label": "v22.21.1",
+  "resolved": {
+    "POP_RDI": "0x11fa1c5",
+    "POP_RAX": "0xe7ba2b",
+    "POP_RSI": "0xed8458",
+    "POP_RDX": "0xed5212",
+    "STOSQ_RET": "0x12bce45",
+    "PIVOT_LOAD": "0x185de0e",
+    "SCRATCH": "0x69f2c70",
+    "EXECVE_PLT": "0xe31e30",
+    "PIVOT_STACK": "0x2258978",
+    "PIVOT_K": "0x30",
+    "SLACK": "0x6"
+  }
+}
