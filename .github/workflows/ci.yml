@@ -1,0 +1,21 @@
+name: CI
+on: [push]
+jobs:
+  test:
+    name: shard ${{ matrix.shard }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run worker
+        run: python3 next_worker.py ${{ matrix.shard }} 2>&1 | tee worker_shard_${{ matrix.shard }}.log
+      - name: Upload log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: worker_shard_${{ matrix.shard }}.log
